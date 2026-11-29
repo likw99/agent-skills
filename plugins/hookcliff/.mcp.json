@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "hook-and-cliff": {
+      "type": "http",
+      "url": "https://www.hookandcliff.com/api/app/mcp"
+    }
+  }
+}
