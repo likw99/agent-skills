@@ -29,7 +29,7 @@ Write `bible.json` to `assets/bible.schema.json`: title, logline, core emotion, 
 
 Every name, place and event is original. Use the formula's pattern, never a known title, a real person or a brand.
 
-Run `node scripts/validate_bible.mjs series/<slug>/bible.json` and fix what it reports.
+Check `bible.json` against `assets/bible.schema.json` yourself: every field the schema requires, with the types and limits it gives, and every character's name spelled the same everywhere. Fix what does not match.
 
 **Gate:** "Is this the show? Change anything before we lock the cast."
 
@@ -63,11 +63,11 @@ Read `continuity.md` first and carry over what happened: wounds, outfits, who kn
 
 Write `shots/NN.json` to `references/shot-spec.md`: one shot per object, 5 to 15 seconds each, 9:16, every character named exactly as in the bible, every shot that shows a character pointing at that character's reference. Then write each shot's prompt in the form `references/renderers/<their tool>.md` gives.
 
-Run `node scripts/validate_shots.mjs series/<slug>/shots/NN.json series/<slug>/bible.json` and fix what it reports.
+Check `shots/NN.json` against `references/shot-spec.md` yourself: every shot 5 to 15 seconds at 9:16, every character named exactly as in `bible.json`, and every shot with a character pointing at that character's reference. Fix what does not match.
 
 ## 7. Price it, then ask
 
-Run `node scripts/estimate_cost.mjs --tool <tool> --plan <plan> --model <model> --resolution <res> --seconds <episode seconds> --takes <takes per shot>`. Use 3 takes per shot unless the user has their own number from earlier episodes (`budget.md`).
+Price the batch with the Hook & Cliff connector's `estimate_cost` tool (this plugin adds the connector; sign in when asked). Without it, work it out from `references/prices.md`: shots × takes × seconds per shot × credits a second, then dollars at the plan's price per credit. Use 3 takes per shot unless the user has their own number from earlier episodes (`budget.md`).
 
 Show: shots, generations, credits, dollars, and how many such episodes their plan covers a month. Say the prices' date (`references/prices.md`) and that their tool's page wins if it differs. Suggest the cheaper route when there is one: a draft model for blocking, the final model only for kept shots.
 

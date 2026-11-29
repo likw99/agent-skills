@@ -33,7 +33,7 @@ The Hook & Cliff connector adds this week's lanes, a premise check, prices and (
 
 - `skills/hookcliff/`: the skill in English; `skills/hookcliff-zh/`: in Traditional Chinese.
 - References: season formulas, the trope vocabulary, this week's lanes, a dated price table for seven tools, notes for each video tool, the shot spec, a publishing checklist.
-- Scripts (Node.js 18+, no dependencies): `estimate_cost.mjs`, `validate_bible.mjs`, `validate_shots.mjs`.
+- Pricing through the connector's `estimate_cost` tool, or from the dated price table. (The `skills/` copy and the download add three Node.js scripts that check the bible and shots and price an episode offline.)
 
 The lanes and prices are rebuilt every week. Prices are read from each vendor's page on the date shown; the vendor's page wins. Lanes are counts of what was posted, not a forecast of views.
 
@@ -43,4 +43,4 @@ Questions: https://www.hookandcliff.com/support. Privacy: https://www.hookandcli
 
 ## License
 
-MIT. See NOTICE for the open-source projects whose ideas we learned from.
+MIT. See NOTICE.md for the open-source projects whose ideas we learned from.
