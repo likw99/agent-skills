@@ -1,6 +1,6 @@
 # Prices
 
-Read from each vendor's own page on the date shown (`secondary` marks a third-party page). Prices change often: the vendor's page wins. `scripts/estimate_cost.mjs` reads `../assets/prices.json`, the same table.
+Read from each vendor's own page on the date shown (`secondary` marks a third-party page). Prices change often: the vendor's page wins. The connector's `estimate_cost` tool prices from the same table.
 
 ## Higgsfield
 

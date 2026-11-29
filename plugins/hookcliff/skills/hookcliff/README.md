@@ -6,7 +6,6 @@ Version 2026.48.1. Plan an AI drama series with your own Claude and your own vid
 
 - **Claude Code:** unzip into `~/.claude/skills/` (all your projects) or `.claude/skills/` in one project, so you have `.claude/skills/hookcliff/SKILL.md`. Start Claude Code and say "plan an AI drama series".
 - **Claude apps:** Settings → Capabilities → Skills → upload this zip (where your plan offers skills).
-- The scripts need Node.js 18 or later.
 
 ## Connect your video tool (optional)
 

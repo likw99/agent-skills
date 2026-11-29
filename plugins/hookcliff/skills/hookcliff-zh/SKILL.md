@@ -29,7 +29,7 @@ description: 用你自己的影片工具規劃並製作 AI 短劇（直式微短
 
 所有人名、地名和事件都必須原創。借用公式的結構，絕不使用已知作品、真實人物或品牌。
 
-執行 `node scripts/validate_bible.mjs series/<代號>/bible.json`，修正它指出的問題。
+自己對照 `assets/bible.schema.json` 檢查 `bible.json`：結構要求的每個欄位、型別與限制都符合，每個角色的名字在各處寫法一致。修正不符之處。
 
 **閘門：**「這就是這部劇了嗎？鎖定角色前還要改什麼？」
 
@@ -63,11 +63,11 @@ description: 用你自己的影片工具規劃並製作 AI 短劇（直式微短
 
 依 `references/shot-spec.md` 寫 `shots/NN.json`：一個物件一個鏡頭，每個 5 到 15 秒，9:16，角色名稱與聖經完全一致，每個出現角色的鏡頭都指向該角色的參考圖。再依 `references/renderers/<使用者的工具>.md` 的格式寫出每個鏡頭的提示詞。
 
-執行 `node scripts/validate_shots.mjs series/<代號>/shots/NN.json series/<代號>/bible.json`，修正它指出的問題。
+自己對照 `references/shot-spec.md` 檢查 `shots/NN.json`：每個鏡頭 5 到 15 秒、9:16，角色名稱與 `bible.json` 完全一致，每個出現角色的鏡頭都指向該角色的參考圖。修正不符之處。
 
 ## 7. 先算錢，再問
 
-執行 `node scripts/estimate_cost.mjs --tool <工具> --plan <方案> --model <模型> --resolution <解析度> --seconds <每集秒數> --takes <每個鏡頭的生成次數>`。除非 `budget.md` 已有使用者前幾集的實際數字，否則每個鏡頭以 3 次計算。
+用 Hook & Cliff 連接器的 `estimate_cost` 工具估算這批成本（本外掛已加入連接器，依提示登入）。沒有連接器時，依 `references/prices.md` 自己算：鏡頭數 × 每鏡頭生成次數 × 每鏡頭秒數 × 每秒點數，再以方案的每點價格換算美元。除非 `budget.md` 已有使用者前幾集的實際數字，否則每個鏡頭以 3 次計算。
 
 列出：鏡頭數、生成次數、點數、美元，以及使用者的方案每月可以做幾集。說明價格的日期（`references/prices.md`），並提醒若與工具頁面不同，以工具頁面為準。有更便宜的做法就提出來：先用草稿模型排動作，只有要保留的鏡頭才用正式模型。
 
