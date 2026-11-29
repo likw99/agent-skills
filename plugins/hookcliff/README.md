@@ -39,7 +39,11 @@ The lanes and prices are rebuilt every week. Prices are read from each vendor's 
 
 ## Support and privacy
 
-Questions: https://www.hookandcliff.com/support. Privacy: https://www.hookandcliff.com/privacy. The skill runs in your agent and sends nothing anywhere; the optional connector is described at https://www.hookandcliff.com/connector.
+- Support: support@hookandcliff.com or https://www.hookandcliff.com/support
+- Privacy policy: https://www.hookandcliff.com/privacy
+- What the connector does and stores: https://www.hookandcliff.com/connector
+
+The skill runs in your agent and sends nothing anywhere itself.
 
 ## License
 
