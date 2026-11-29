@@ -1,0 +1,19 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "name": "io.github.likw99/hookcliff",
+  "title": "Hook & Cliff",
+  "description": "Lanes, a premise check, episode prices and series continuity for AI short-drama makers. Plans only; never generates media.",
+  "version": "2026.48.1",
+  "websiteUrl": "https://www.hookandcliff.com/connector",
+  "repository": {
+    "url": "https://github.com/likw99/agent-skills",
+    "source": "github",
+    "subfolder": "plugins/hookcliff"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.hookandcliff.com/api/app/mcp"
+    }
+  ]
+}

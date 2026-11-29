@@ -16,6 +16,17 @@ General form:
 npx skills add <owner/repo>
 ```
 
+Install one skill, or install a skill as a Claude Code plugin from this repository's marketplace:
+
+```bash
+npx skills add likw99/agent-skills --skill hookcliff
+```
+
+```text
+/plugin marketplace add likw99/agent-skills
+/plugin install hookcliff@likw99-skills
+```
+
 After installation, invoke a skill by name in your agent prompt, for example:
 
 ```text
@@ -80,6 +91,14 @@ Use $domain-research to find available domains for my startup idea.
 - "/trustskills https://github.com/likw99/agent-skills"
 - "Is this skill source official?"
 
+### [hookcliff](skills/hookcliff/SKILL.md)
+**Description:** Plans and runs an AI short drama (vertical micro drama) series with your own video tool: picks a story lane from this week's data, writes a series bible with a locked cast, plans the season, writes shots for Higgsfield, OpenArt, Pollo, Dreamina or the Seedance API, and prices each episode before anything is generated. Plans only; never generates video. Traditional Chinese: [hookcliff-zh](skills/hookcliff-zh/SKILL.md). Also a Claude Code plugin with a live-data connector: see [plugins/hookcliff](plugins/hookcliff/README.md).
+
+**Usage:**
+- "Plan an AI drama series."
+- "What will a 90-second episode cost on Higgsfield?"
+
 ## Structure
 - `skills/`: Source code for skills.
+- `plugins/`: Skills packaged as Claude Code plugins (listed in `.claude-plugin/marketplace.json`).
 - `specs/`: Design specifications for skills.

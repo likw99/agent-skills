@@ -1,0 +1,394 @@
+{
+  "version": "2026.48.1",
+  "vendors": [
+    {
+      "key": "higgsfield",
+      "name": "Higgsfield",
+      "kind": "subscription",
+      "pricingUrl": "https://higgsfield.ai/pricing",
+      "checked": "2026-11-27",
+      "confidence": "primary",
+      "creditsExpire": true,
+      "mcp": "https://mcp.higgsfield.ai/mcp",
+      "plans": [
+        {
+          "key": "plus",
+          "name": "Plus",
+          "usdMonthly": 59,
+          "credits": 1200
+        },
+        {
+          "key": "ultra",
+          "name": "Ultra",
+          "usdMonthly": 129,
+          "credits": 3000
+        }
+      ],
+      "rates": [
+        {
+          "model": "seedance-2.5",
+          "modelName": "Seedance 2.5",
+          "resolution": "720p",
+          "unit": "per-second",
+          "credits": 7,
+          "clipSec": 30,
+          "audio": true,
+          "source": "https://higgsfield.ai/blog/seedance-2-5-pricing-2026"
+        },
+        {
+          "model": "seedance-2.5",
+          "modelName": "Seedance 2.5",
+          "resolution": "480p",
+          "unit": "per-second",
+          "credits": 3,
+          "clipSec": 30,
+          "audio": true,
+          "source": "https://higgsfield.ai/blog/seedance-2-5-pricing-2026"
+        },
+        {
+          "model": "seedance-2.0",
+          "modelName": "Seedance 2.0",
+          "resolution": "720p",
+          "unit": "per-second",
+          "credits": 6,
+          "clipSec": 15,
+          "audio": true,
+          "source": "https://higgsfield.ai/blog/seedance-2-5-pricing-2026"
+        }
+      ],
+      "notes": [
+        "Seedance 2.5 needs Plus or above, per Higgsfield's help centre (2026-11-17); Starter ($19, 270 credits) is left out.",
+        "Annual billing is cheaper per credit (Plus $30 a month billed yearly); the table uses monthly billing."
+      ]
+    },
+    {
+      "key": "openart",
+      "name": "OpenArt",
+      "kind": "subscription",
+      "pricingUrl": "https://openart.ai/pricing",
+      "checked": "2026-11-27",
+      "confidence": "primary",
+      "creditsExpire": true,
+      "plans": [
+        {
+          "key": "starter",
+          "name": "Starter",
+          "usdMonthly": 14,
+          "credits": 4000
+        },
+        {
+          "key": "plus",
+          "name": "Plus",
+          "usdMonthly": 34,
+          "credits": 12000
+        },
+        {
+          "key": "pro",
+          "name": "Pro",
+          "usdMonthly": 56,
+          "credits": 24000
+        }
+      ],
+      "rates": [
+        {
+          "model": "seedance-2.5",
+          "modelName": "Seedance 2.5",
+          "resolution": "720p",
+          "unit": "per-second",
+          "credits": 130,
+          "clipSec": 10,
+          "audio": true,
+          "source": "https://higgsfield.ai/blog/seedance-2-5-pricing-2026",
+          "secondary": true,
+          "note": "1,300 credits for a 10 s clip, as quoted by a competitor's blog; OpenArt shows costs only in its generator"
+        },
+        {
+          "model": "seedance-2.0",
+          "modelName": "Seedance 2.0",
+          "resolution": "720p",
+          "unit": "per-second",
+          "credits": 80,
+          "clipSec": 10,
+          "audio": true,
+          "source": "https://higgsfield.ai/blog/seedance-2-5-pricing-2026",
+          "secondary": true,
+          "note": "800 credits for a 10 s clip, as quoted by a competitor's blog"
+        }
+      ]
+    },
+    {
+      "key": "dreamina",
+      "name": "Dreamina",
+      "kind": "subscription",
+      "pricingUrl": "https://dreamina.capcut.com/seedance/seedance-2-0-pricing",
+      "checked": "2026-11-27",
+      "confidence": "primary",
+      "plans": [
+        {
+          "key": "basic",
+          "name": "Basic",
+          "usdMonthly": 15,
+          "credits": 1575
+        }
+      ],
+      "rates": [
+        {
+          "model": "seedance-2.0",
+          "modelName": "Seedance 2.0",
+          "resolution": "720p",
+          "unit": "per-second",
+          "credits": 17,
+          "clipSec": 15,
+          "audio": true
+        },
+        {
+          "model": "seedance-2.0-fast",
+          "modelName": "Seedance 2.0 Fast",
+          "resolution": "720p",
+          "unit": "per-second",
+          "credits": 8,
+          "clipSec": 15,
+          "audio": true
+        },
+        {
+          "model": "seedance-2.0-mini",
+          "modelName": "Seedance 2.0 Mini",
+          "resolution": "720p",
+          "unit": "per-second",
+          "credits": 5,
+          "clipSec": 15,
+          "audio": true
+        },
+        {
+          "model": "seedance-2.5",
+          "modelName": "Seedance 2.5",
+          "resolution": "720p",
+          "unit": "per-second",
+          "credits": 37,
+          "clipSec": 30,
+          "audio": true,
+          "source": "https://higgsfield.ai/blog/seedance-2-5-pricing-2026",
+          "secondary": true,
+          "note": "370 credits for 10 s, as quoted by a competitor's blog"
+        }
+      ],
+      "notes": [
+        "Basic renews at $15 a month; the page states 1,575 credits for the first month and does not restate the credits on renewal, so the table assumes the same."
+      ]
+    },
+    {
+      "key": "kling",
+      "name": "Kling AI",
+      "kind": "subscription",
+      "pricingUrl": "https://kling.ai/blog/kling-video-3-0-credit-cost-guide",
+      "checked": "2026-11-27",
+      "confidence": "primary",
+      "plans": [
+        {
+          "key": "standard",
+          "name": "Standard",
+          "usdMonthly": 8.8,
+          "credits": 660
+        },
+        {
+          "key": "pro",
+          "name": "Pro",
+          "usdMonthly": 32.56,
+          "credits": 3000
+        },
+        {
+          "key": "premier",
+          "name": "Premier",
+          "usdMonthly": 80.96,
+          "credits": 8000
+        }
+      ],
+      "rates": [
+        {
+          "model": "kling-3.0",
+          "modelName": "Kling 3.0",
+          "resolution": "720p",
+          "unit": "per-second",
+          "credits": 9,
+          "clipSec": 15,
+          "audio": true,
+          "source": "https://www.atlascloud.ai",
+          "secondary": true,
+          "note": "45 credits for a 5 s clip with sound, from an undated third-party page"
+        }
+      ],
+      "notes": [
+        "Plan prices are the renewal prices on Kling's own blog (2026-07-28); first months are discounted."
+      ]
+    },
+    {
+      "key": "runway",
+      "name": "Runway",
+      "kind": "subscription",
+      "pricingUrl": "https://runway.com/pricing",
+      "checked": "2026-11-27",
+      "confidence": "primary",
+      "creditsExpire": true,
+      "plans": [
+        {
+          "key": "standard",
+          "name": "Standard",
+          "usdMonthly": 15,
+          "credits": 625
+        },
+        {
+          "key": "pro",
+          "name": "Pro",
+          "usdMonthly": 35,
+          "credits": 2250
+        },
+        {
+          "key": "max",
+          "name": "Max",
+          "usdMonthly": 95,
+          "credits": 9500
+        }
+      ],
+      "rates": [
+        {
+          "model": "seedance-2.0",
+          "modelName": "Seedance 2.0 Pro",
+          "resolution": "1080p",
+          "unit": "per-second",
+          "credits": 40,
+          "clipSec": 15,
+          "audio": true,
+          "note": "160 credits per 4 s"
+        }
+      ]
+    },
+    {
+      "key": "byteplus",
+      "name": "BytePlus ModelArk (API)",
+      "kind": "api",
+      "pricingUrl": "https://docs.byteplus.com/docs/en/modelark/model-pricing.md",
+      "checked": "2026-11-27",
+      "confidence": "primary",
+      "plans": [],
+      "rates": [
+        {
+          "model": "seedance-2.5",
+          "modelName": "Seedance 2.5",
+          "resolution": "720p",
+          "unit": "per-second",
+          "usd": 0.2312,
+          "clipSec": 30,
+          "audio": true
+        },
+        {
+          "model": "seedance-2.5",
+          "modelName": "Seedance 2.5",
+          "resolution": "1080p",
+          "unit": "per-second",
+          "usd": 0.5686,
+          "clipSec": 30,
+          "audio": true
+        },
+        {
+          "model": "seedance-2.0",
+          "modelName": "Seedance 2.0",
+          "resolution": "720p",
+          "unit": "per-second",
+          "usd": 0.1512,
+          "clipSec": 15,
+          "audio": true
+        },
+        {
+          "model": "seedance-2.0",
+          "modelName": "Seedance 2.0",
+          "resolution": "1080p",
+          "unit": "per-second",
+          "usd": 0.3742,
+          "clipSec": 15,
+          "audio": true
+        },
+        {
+          "model": "seedance-2.0-fast",
+          "modelName": "Seedance 2.0 Fast",
+          "resolution": "720p",
+          "unit": "per-second",
+          "usd": 0.121,
+          "clipSec": 15,
+          "audio": true
+        },
+        {
+          "model": "seedance-2.0-mini",
+          "modelName": "Seedance 2.0 Mini",
+          "resolution": "720p",
+          "unit": "per-second",
+          "usd": 0.0756,
+          "clipSec": 15,
+          "audio": true
+        }
+      ],
+      "notes": [
+        "Priced per million tokens; seconds are converted at 24 frames a second (21,600 tokens a second at 720p, 48,600 at 1080p), which matches BytePlus's own example of $0.35 for 5 s of Seedance 2.0 at 480p.",
+        "Needs a BytePlus account and, for some models, a prepaid pack."
+      ]
+    },
+    {
+      "key": "fal",
+      "name": "fal (API)",
+      "kind": "api",
+      "pricingUrl": "https://fal.ai/models/bytedance/seedance-2.5/text-to-video",
+      "checked": "2026-11-27",
+      "confidence": "primary",
+      "plans": [],
+      "rates": [
+        {
+          "model": "seedance-2.5",
+          "modelName": "Seedance 2.5",
+          "resolution": "720p",
+          "unit": "per-second",
+          "usd": 0.473,
+          "clipSec": 30,
+          "audio": true
+        },
+        {
+          "model": "seedance-2.5",
+          "modelName": "Seedance 2.5",
+          "resolution": "480p",
+          "unit": "per-second",
+          "usd": 0.2205,
+          "clipSec": 30,
+          "audio": true
+        },
+        {
+          "model": "seedance-2.0",
+          "modelName": "Seedance 2.0",
+          "resolution": "720p",
+          "unit": "per-second",
+          "usd": 0.3034,
+          "clipSec": 15,
+          "audio": true,
+          "source": "https://fal.ai/models/bytedance/seedance-2.0/text-to-video"
+        },
+        {
+          "model": "seedance-2.0",
+          "modelName": "Seedance 2.0",
+          "resolution": "1080p",
+          "unit": "per-second",
+          "usd": 0.682,
+          "clipSec": 15,
+          "audio": true,
+          "source": "https://fal.ai/models/bytedance/seedance-2.0/text-to-video"
+        },
+        {
+          "model": "seedance-2.0-fast",
+          "modelName": "Seedance 2.0 Fast",
+          "resolution": "720p",
+          "unit": "per-second",
+          "usd": 0.2419,
+          "clipSec": 15,
+          "audio": true,
+          "source": "https://fal.ai/models/bytedance/seedance-2.0/text-to-video"
+        }
+      ]
+    }
+  ]
+}

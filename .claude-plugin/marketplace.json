@@ -1,0 +1,16 @@
+{
+  "name": "likw99-skills",
+  "owner": {
+    "name": "likw99",
+    "url": "https://github.com/likw99"
+  },
+  "description": "likw99's agent skills packaged as Claude Code plugins.",
+  "plugins": [
+    {
+      "name": "hookcliff",
+      "source": "./plugins/hookcliff",
+      "description": "Plan AI short dramas in Claude with the video tool you already use: a story lane from this week's data, a series bible with a locked cast, shots for Higgsfield, OpenArt, Pollo, Dreamina or the Seedance API, and every episode priced before you generate. Plans only: it never generates video, images or audio.",
+      "version": "2026.48.1"
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Series bible",
+  "type": "object",
+  "required": [
+    "title",
+    "logline",
+    "look",
+    "hook",
+    "cast",
+    "episodes",
+    "paywallEpisode"
+  ],
+  "properties": {
+    "title": {
+      "type": "string",
+      "maxLength": 120
+    },
+    "logline": {
+      "type": "string",
+      "maxLength": 600
+    },
+    "coreEmotion": {
+      "type": "string",
+      "maxLength": 80
+    },
+    "look": {
+      "type": "string",
+      "maxLength": 300,
+      "description": "The series look every shot inherits."
+    },
+    "hook": {
+      "type": "string",
+      "maxLength": 400,
+      "description": "What the viewer sees in the first three seconds of episode 1."
+    },
+    "cast": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 8,
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "role",
+          "look",
+          "voice"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "maxLength": 60
+          },
+          "role": {
+            "type": "string",
+            "maxLength": 160
+          },
+          "look": {
+            "type": "string",
+            "maxLength": 500,
+            "description": "Written to be drawn: age, face, hair, build, signature outfit."
+          },
+          "voice": {
+            "type": "string",
+            "maxLength": 200,
+            "description": "Pitch, pace, accent, manner."
+          },
+          "want": {
+            "type": "string",
+            "maxLength": 200
+          },
+          "secret": {
+            "type": "string",
+            "maxLength": 200
+          }
+        }
+      }
+    },
+    "episodes": {
+      "type": "array",
+      "minItems": 3,
+      "items": {
+        "type": "object",
+        "required": [
+          "number",
+          "beat",
+          "cliffhanger"
+        ],
+        "properties": {
+          "number": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "title": {
+            "type": "string",
+            "maxLength": 120
+          },
+          "beat": {
+            "type": "string",
+            "maxLength": 400
+          },
+          "cliffhanger": {
+            "type": "string",
+            "maxLength": 300
+          }
+        }
+      }
+    },
+    "paywallEpisode": {
+      "type": "integer",
+      "minimum": 1
+    }
+  }
+}
