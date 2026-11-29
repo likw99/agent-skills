@@ -1,13 +1,17 @@
 {
   "name": "hookcliff",
+  "displayName": "Hook & Cliff: AI drama showrunner",
   "version": "2026.48.1",
   "description": "Plan AI short dramas in Claude with the video tool you already use: a story lane from this week's data, a series bible with a locked cast, shots for Higgsfield, OpenArt, Pollo, Dreamina or the Seedance API, and every episode priced before you generate. Plans only: it never generates video, images or audio.",
   "author": {
     "name": "Hook & Cliff",
     "url": "https://www.hookandcliff.com"
   },
-  "homepage": "https://www.hookandcliff.com/skill",
+  "homepage": "https://www.hookandcliff.com",
+  "documentationUrl": "https://www.hookandcliff.com/skill",
+  "supportUrl": "https://www.hookandcliff.com/support",
   "privacyPolicyUrl": "https://www.hookandcliff.com/privacy",
+  "termsOfServiceUrl": "https://www.hookandcliff.com/terms",
   "repository": "https://github.com/likw99/agent-skills",
   "license": "MIT",
   "keywords": [
